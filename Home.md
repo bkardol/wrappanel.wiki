@@ -1,6 +1,6 @@
 Welcome to the WrapPanel wiki!
 
-# INFO
+# Info
 As the VariableSizedWrapGrid and ItemsWrapGrid both take either user defined sizes or take the size of the first child it isn't easy to display a collection of items with various sizes.
 Exactly for this case I built the WrapPanel.
 
@@ -8,7 +8,8 @@ The repository contains two directories:
 * WrapPanel, containing the source of the WrapPanel itself;
 * WrapPanel.Example, containing an example application demonstrating the use of the WrapPanel.
 
-# QUICK-START
+
+# Quick-Start
 In your xaml page add the following namespace: 
 ```xml
 xmlns:wp="using:WrapPanel"
