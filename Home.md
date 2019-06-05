@@ -8,4 +8,5 @@ The repository contains two directories:
 * WrapPanel.Example, containing an example application demonstrating the use of the WrapPanel.
 
 Below, a screenshot of the WrapPanel in action where all children are sorted by size. 
+
 [[https://github.com/bkardol/wrappanel/blob/master/_images/WrapPanel.Example.png|alt=wrappanel example]]
